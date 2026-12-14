@@ -64,6 +64,18 @@ https://raw.githubusercontent.com/yoyo-mical/mycode/sim-timing-downloads/WuhaoSt
 
 SHA256：`e2432708e0cc4f528a49a78779d61673d6159ec97429b9c6df1db9b02348c1c3`
 
+## 桌面版 v0.6.4 NativeReview（2026-12-14）
+
+Windows x64，需 .NET Framework 4.8 与 WebView2。完整解压后运行「启动工具.exe」，沿用现有授权及 settings.json。
+
+本版包含电性评估参考清单与公版维护、多段 EQ、可配置棋盘格、外观比例和深色琥珀主题。云端构建及计算回归已通过，Windows 实机操作待验收。
+
+```text
+https://raw.githubusercontent.com/yoyo-mical/mycode/sim-timing-downloads/SimTimingTools-Light-net48-v0.6.4-NativeReview.zip
+```
+
+SHA-256：`4aca3f4c60ce001fd3ce95958584a2eb859bc9cfb5a4ce9fb914c29e617160fc`
+
 ## 桌面版 v0.6.3（2026-11-10）
 
 同步最新 HTML 功能，连接联动、派生 Data、像素跨帧保持和 CKH 步进核心迁入受保护 C#；没有增加 V8/ICU。约1.43MB。原授权、公钥与配置方式兼容。单独完整解压，沿用自己的 settings.json，从顶层启动工具.exe 打开；不使用旧组件覆盖新包。Windows实机交互待验收。
